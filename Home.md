@@ -1,7 +1,3 @@
-1. [What is Lunar Helper?](#what-is-lunar-helper)
-2. [What does this wiki contain?](#what-does-this-wiki-contain)
-3. [What should I know before reading this?](#what-should-I-know-before-reading-this)
-
 **Note: This wiki is applicable for versions of Lunar Helper >= v4.0.0, for earlier versions consult the corresponding readmes/release notes**
 
 ## What is Lunar Helper?
