@@ -2,11 +2,13 @@
 2. [What does this wiki contain?](#what-does-this-wiki-contain)
 3. [What should I know before reading this?](#what-should-I-know-before-reading-this)
 
+**Note: This wiki is applicable for versions of Lunar Helper >= v4.0.0, for earlier versions consult the corresponding readmes/release notes**
+
 ## What is Lunar Helper?
 
 Lunar Helper is a build system for Super Mario World ROMs originally created by Maddy Thorson. This repository contains a heavily modified version of the tool, with various additional features, quality of life improvements and fixes.
 
-This specific version of Lunar Helper is designed to be used alongside [Lunar Monitor](https://github.com/Underrout/lunar-monitor). Together, they offer a very streamlined workflow when combined with [git](https://git-scm.com/), which makes manual backups and Lunar Magic's restore system unnecessary and comes with various additional upsides. You do not **have** to use git with Lunar Helper and Lunar Monitor, but I personally highly recommend it and will try to make this wiki a decent entry point into using git for the first time if you're not familiar with it.
+This specific version of Lunar Helper also includes a tool called Lunar Monitor. Together, they offer a very streamlined workflow when combined with [git](https://git-scm.com/), which makes manual backups and Lunar Magic's restore system unnecessary and comes with various additional upsides. You do not **have** to use git with Lunar Helper and Lunar Monitor, but I personally highly recommend it and will try to make this wiki a decent entry point into using git for the first time if you're not familiar with it.
 
 At its core, Lunar Helper is about ensuring that your ROM can be rebuilt even if it were to go missing or become damaged. It can also help with debugging resource conflicts and uncovering additional freespace in supposedly full ROMs. To accomplish this, Lunar Monitor plugs directly into Lunar Magic in order to export resources (levels, map16, overworlds, etc.) as you edit them. Lunar Helper can then use these extracted resources, as well as all your patches, sprites, blocks, etc. in order to rebuild your ROM.
 
