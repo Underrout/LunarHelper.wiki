@@ -1,6 +1,4 @@
-# Setting up Lunar Helper
-
-## Alternatives to manual setup
+# Alternatives to manual setup
 
 If you would prefer to not have to bother with manually setting up Lunar Helper and Lunar Monitor, you might be interested in using a "baserom", which are templates for hacking projects that usually come pre-configured with many useful tools and resources.
 
@@ -9,7 +7,7 @@ Some baseroms that come set up with Lunar Helper and Lunar Monitor are:
 - my own [ template](https://github.com/Underrout/smw-project-template) which is continually updated with the newest versions of Lunar Helper and Lunar Monitor
 - the [Romhack Races Baserom](https://github.com/romhackraces/baserom/releases/latest) (at least accurate for versions of the baserom from 4.7 to 4.11)
 
-## Manual setup
+# Manual setup
 
 First, let's create a new folder for our project, you can name yours whatever you want, I'll just refer to it as the `MyHack` folder for now. If you already have a project that you would like to use Lunar Helper with, you just use that folder instead of making a new one, but please make a backup of the whole folder first, just to be safe!
 
@@ -30,7 +28,7 @@ Let's take a look through the config files, these are the files starting with `c
 
 These files tell Lunar Helper about the structure of your project and let you customize Lunar Helper's behavior.
 
-### dir
+## dir
 
 Let's start with `config_project.txt`. Go ahead and open the file in a text editor of your choice. At the very top, you will see:
 ```
@@ -50,7 +48,7 @@ dir = ../
 
 Note that you can use either `/` or `\` as a path separator, so `C:/Users/Me/Documents/MyHack` and `C:\Users\Me\Documents\MyHack` are both fine.
 
-### Initial patch
+## Initial patch
 
 Next is the initial patch:
 
@@ -68,7 +66,7 @@ You can now remove the `initial_patches` folder from your `LunarHelper` folder, 
 
 *See also:* [Creating your own initial patch](TODO)
 
-### Patches
+## Patches
 
 Next is the patch list:
 ```
@@ -84,7 +82,7 @@ Every patch that is listed in the `patches` list between the square brackets (`[
 
 For a new project, you can leave this as is (or remove the two examples). If you have an existing project or want to insert patches right away, see [Inserting patches](TODO).
 
-### Tools
+## Tools
 
 Next are all of the tools:
 ```
@@ -164,7 +162,7 @@ MyHack/
         └── list.txt
 ```
 
-### Content
+## Content
 
 Next are various files and folders representing the actual content of your hack:
 
@@ -197,7 +195,7 @@ MyHack/
 If you're working on a new project, keep this commented out until you actually add title screen movement data, then uncomment it and place the savestate containing your recorded movement at the `title_moves` path.  
 If you're working on a preexisting project and are using custom title screen movement see [Porting title screen movement](TODO).
 
-### Build order
+## Build order
 
 The last part of `config_project.txt` is the `build_order` list:
 ```
@@ -304,4 +302,6 @@ then we could write `temp = Build/Temp/Temp.smc` and have the temporary ROM be b
 
 Make sure to save your config files are editing them!
 
-Your Lunar Helper should now be fully set up. Feel free to move on to [Setting up Lunar Monitor](TODO).
+Your Lunar Helper should now be fully set up, if you're following along with this setup, feel free to now move on to [Setting up Lunar Monitor](TODO). 
+
+Note that we did not cover all possible configuration variables. For additional "advanced" configuration variables that may be useful for some users, please see [Advanced build variables](TODO).
