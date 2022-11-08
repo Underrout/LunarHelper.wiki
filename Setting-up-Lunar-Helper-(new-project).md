@@ -95,7 +95,7 @@ flips_path = Tools/FLIPS/flips.exe
 -- addmusick_path = Tools/AddMusicK/AddMusicK.exe
 -- uberasm_path = Tools/UberASMTool/UberASMTool.exe
 ```
-You might be wondering what `LunarMonitorLoader.exe` is, this will be covered in more detail in [Lunar Monitor's setup instructions](TODO).
+You might be wondering what `LunarMonitorLoader.exe` is, this will be covered in more detail in [Setting up Lunar Monitor](Setting-up-Lunar-Monitor).
 
 For now, just create a `Tools` folder in your project folder, for me this would be `MyHack/Tools`, then put a `LunarMagic` and `FLIPS` folder inside of it. After that, put the Lunar Magic executable you want to use in the `LunarMagic` folder and your FLIPS executable in the `FLIPS` folder. Afterwards, your project's folder structure should look something like this:
 
