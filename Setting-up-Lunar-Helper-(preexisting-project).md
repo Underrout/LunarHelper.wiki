@@ -15,7 +15,7 @@ Open the archive, it should contain the following:
 
 Create a new folder in your project folder and call it something like `LunarHelper`. In our example, this will be `MyHack/LunarHelper`. Take all the files mentioned above and copy them into this new `LunarHelper` folder.
 
-## Configuration
+# Configuration
 
 Let's take a look through the config files, these are the files starting with `config_`. 
 
