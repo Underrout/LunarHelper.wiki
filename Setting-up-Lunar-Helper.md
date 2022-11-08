@@ -244,7 +244,7 @@ Note that the `Patches` entry in the build order means "apply all patches from t
 
 Of course, you can move different entries in the build order up or down freely as needed, though this shouldn't generally be necessary unless there is some sort of dependency between different tools or patches (which *can* happen in practice).
 
-### ROM paths
+## ROM paths
 
 That should be it for `config_project.txt`, let's switch over to `config_user.txt`.
 
