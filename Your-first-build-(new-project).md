@@ -21,13 +21,13 @@ MyHack/
 
 Open `LunarHelper/LunarHelper.exe`, you should be greeted by a screen like this:
 
-![LunarHelper_toU82mTfQ0](https://user-images.githubusercontent.com/8695490/200616506-edaa1b47-fcaf-428b-9ab0-18099cf43af6.png)
+![LunarHelper_MkNe3a7stu](https://user-images.githubusercontent.com/8695490/200652878-0038ba4b-4a37-4d9c-bfd9-c19d7113f26e.png)
 
 Pressing `H` will explain each of the available functions, but for now we will focus only on the `B - (Re)Build` function. All (remaining) functions will later be explained in [Using Lunar Helper](Using-Lunar-Helper).
 
 Go ahead and press `B` to start the build now!
 
-![LunarHelper_hj6A68Yfsv](https://user-images.githubusercontent.com/8695490/200617729-79a07377-ee38-4c21-a971-645c6e060165.png)
+![LunarHelper_KmywcMY6Q7](https://user-images.githubusercontent.com/8695490/200652903-aed1ec2e-0b84-4c7b-86a3-b4a0d64c1767.png)
 
 If you've followed the instructions so far, you should see something similar to this. If you get any errors, ensure that your configuration variables are all correctly set up.
 
@@ -35,11 +35,11 @@ As you can see, Lunar Helper was about to insert our hack's graphics, but couldn
 
 Trying to import graphics without exporting them first would lead to an error, so Lunar Helper is offering to create a vanilla graphics folder for us by exporting them from the temporary ROM that has been patched with the `initial_patch.bps` file. Go ahead and press `Y` to make Lunar Helper do this:
 
-![LunarHelper_GtQcKpSvJI](https://user-images.githubusercontent.com/8695490/200618697-5a820835-c198-4b2b-be72-f4c3e242602c.png)
+![LunarHelper_JTYc8fWiM0](https://user-images.githubusercontent.com/8695490/200652926-feb5c368-457e-4d88-b1de-4420d4cbd3fd.png)
 
 Go ahead and press `Y` for any remaining prompts like this that come up as well.
 
-![LunarHelper_3ta2qkB6zr](https://user-images.githubusercontent.com/8695490/200620887-b73bf532-0811-42d1-83c9-b29df31e6178.png)
+![LunarHelper_TDBA7mZjWd](https://user-images.githubusercontent.com/8695490/200652939-526f3f23-760f-44d9-b936-7470d91d6db3.png)
 
 Once you see this, the build has succeeded and you have built your first ROM, congratulations!
 
