@@ -239,7 +239,7 @@ Note that the `Patches` entry in the build order means "apply all patches from t
 
 Of course, you can move different entries in the build order up or down freely as needed, though this shouldn't generally be necessary unless there is some sort of dependency between different tools or patches (which *can* happen in practice).
 
-### ROM paths
+## ROM paths
 
 That should be it for `config_project.txt`, let's switch over to `config_user.txt`.
 
@@ -294,7 +294,7 @@ then we could write `temp = Build/Temp/Temp.smc` and have the temporary ROM be b
 
 `package` specifies the path and name of an output .bps patch that Lunar Helper can create for you from your output ROM. Following from the example above, maybe we would like this to also be output in our `Build` folder, then we could use `package = Build/MyFunHack.bps`.
 
-## Finishing up
+# Finishing up
 
 Make sure to save your config files are editing them!
 
