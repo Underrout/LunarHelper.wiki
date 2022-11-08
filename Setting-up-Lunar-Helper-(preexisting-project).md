@@ -7,7 +7,7 @@ First and foremost, please make sure you have a backup of your entire project fo
 The latest version of Lunar Helper can be downloaded [here](https://github.com/Underrout/LunarHelper/releases/latest).
 Just scroll to the bottom of the release. Then, in the "Assets" list, click the `LunarHelper-vX.X.X.zip` link and your browser should download the zip archive.
 
-Open the archive, it should contain the following:
+Open the archive, then open the `LunarHelper` folder, it should contain the following:
 - a `initial_patches` folder
 - an `asar.dll` file
 - multiple config files, ending in `.txt`
