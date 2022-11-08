@@ -80,7 +80,7 @@ patches
 
 Every patch that is listed in the `patches` list between the square brackets (`[` and `]`) will be inserted by Lunar Helper during the build process (using Asar under the hood).
 
-For a new project, you can leave this as is (or remove the two examples). If you have an existing project or want to insert patches right away, see [Inserting patches](TODO).
+For now, you can leave this as is (or remove the two examples). If you want to insert any patches, make sure to specify the path to each of them in this list so that Lunar Helper can apply them for you during the build process (you can keep them in their own `Patches` folder for tidiness if you want).
 
 ## Tools
 
@@ -97,7 +97,7 @@ flips_path = Tools/FLIPS/flips.exe
 ```
 You might be wondering what `LunarMonitorLoader.exe` is, this will be covered in more detail in [Lunar Monitor's setup instructions](TODO).
 
-For now, if you're starting a fresh project, just create a `Tools` folder in your project folder, for me this would be `MyHack/Tools`, then put a `LunarMagic` and `FLIPS` folder inside of it. After that, put the Lunar Magic executable you want to use in the `LunarMagic` folder and your FLIPS executable in the `FLIPS` folder. Afterwards, your project's folder structure should look something like this:
+For now, just create a `Tools` folder in your project folder, for me this would be `MyHack/Tools`, then put a `LunarMagic` and `FLIPS` folder inside of it. After that, put the Lunar Magic executable you want to use in the `LunarMagic` folder and your FLIPS executable in the `FLIPS` folder. Afterwards, your project's folder structure should look something like this:
 
 ```
 MyHack/
@@ -109,7 +109,6 @@ MyHack/
     └── FLIPS/
         └── flips.exe
 ```
-If you're working with a preexisting project, likewise make sure `lunar_monitor_loader_path` points to the folder you have your Lunar Magic in (keep the `LunarMonitorLoader.exe` part the same`) and that `flips_path` points to a valid FLIPS executable.
 
 You can uncomment the other tool's lines if you want to use them for your project, just make sure you repeat the same general procedure for each tool, i.e. a full setup might look something like this:
 
@@ -175,7 +174,7 @@ global_data = Other/global_data.bps
 -- title_moves = Other/title_moves.zst
 ```
 
-`levels` should be the path to a folder which will contain all of the levels in your hack as .mwl files. Whether you're working on a new or preexisting project, just go ahead and create an empty folder called `Levels` in your project directory. In our example case, our folder structure would just look like this afterwards:
+`levels` should be the path to a folder which will contain all of the levels in your hack as .mwl files. Go ahead and create an empty folder called `Levels` in your project directory. In our example case, our folder structure would just look like this afterwards:
 
 ```
 MyHack/
@@ -192,8 +191,7 @@ MyHack/
 `global_data` should be the path to a file which will contain your hack's overworld, credits, title screen and global animation data. Again, don't worry about this too much, it will show up in the `Other` folder later on as well.
 
 `title_moves` is commented out, but can be used to insert custom title screen movement data into your hack during the build process.  
-If you're working on a new project, keep this commented out until you actually add title screen movement data, then uncomment it and place the savestate containing your recorded movement at the `title_moves` path.  
-If you're working on a preexisting project and are using custom title screen movement see [Porting title screen movement](TODO).
+Keep this commented out until you actually add title screen movement data, then uncomment it and place the savestate containing your recorded movement at the `title_moves` path.
 
 ## Build order
 
@@ -280,7 +278,7 @@ MyHack/
 └── Build/
 ```
 
-you would then of course use `output = Build/MyFunHack.smc`. Note that if you're working on a preexisting ROM, the `output` path should point to your preexisting ROM (but make sure to keep a backup).
+you would then of course use `output = Build/MyFunHack.smc`.
 
 `temp` specifies the path and name of a temporary ROM that Lunar Helper will use during the build process. This is to ensure that the build process is completely successful before overwriting the output ROM. You shouldn't really have to change `temp` unless you want to ensure the temporary ROM stays out of sight. For example, maybe it'd be nice to have a Temp folder inside the Build folder just to keep things clean, like this:
 
