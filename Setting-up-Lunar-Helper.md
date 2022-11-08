@@ -22,7 +22,7 @@ Open the archive, it should contain the following:
 
 Create a new folder in your project and call it something like `LunarHelper`. In our example, this will be `MyHack/LunarHelper`. Take all the files mentioned above and copy them into this new `LunarHelper` folder.
 
-## Configuration
+# Configuration
 
 Let's take a look through the config files, these are the files starting with `config_`. 
 
@@ -298,7 +298,7 @@ then we could write `temp = Build/Temp/Temp.smc` and have the temporary ROM be b
 
 `package` specifies the path and name of an output .bps patch that Lunar Helper can create for you from your output ROM. Following from the example above, maybe we would like this to also be output in our `Build` folder, then we could use `package = Build/MyFunHack.bps`.
 
-## Finishing up
+# Finishing up
 
 Make sure to save your config files are editing them!
 
