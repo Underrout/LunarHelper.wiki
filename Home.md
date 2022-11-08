@@ -30,3 +30,10 @@ Out of all of these, you only really **have** to be familiar with Lunar Magic an
 - [PIXI](https://smwc.me/s/26026) - [Tutorial](https://smwc.me/1444600) (optional, custom sprite insertion tool)
 - [UberASM Tool](https://smwc.me/s/28974) - No tutorial available at the moment (optional, custom per-level code insertion tool)
 - [Asar](https://smwc.me/s/25953) - [Tutorial](https://smwc.me/1408014) (also covered in the video series linked above) (optional, generic code/data insertion tool)
+
+# Where do I start?
+
+Depending on whether you're setting up an entirely new project or a preexisting project, you should go to:
+
+- [Lunar Helper setup (new project)](https://github.com/Underrout/LunarHelper/wiki/Setting-up-Lunar-Helper-(new-project))
+- [Lunar Helper setup (preexisting project)](https://github.com/Underrout/LunarHelper/wiki/Setting-up-Lunar-Helper-(preexisting-project))
