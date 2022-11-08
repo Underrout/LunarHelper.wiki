@@ -298,6 +298,6 @@ then we could write `temp = Build/Temp/Temp.smc` and have the temporary ROM be b
 
 Make sure to save your config files are editing them!
 
-Your Lunar Helper should now be fully set up, if you're following along with this setup, feel free to now move on to [Setting up Lunar Monitor](TODO). 
+Your Lunar Helper should now be fully set up, if you're following along with this setup, feel free to now move on to [Setting up Lunar Monitor](Setting-up-Lunar-Monitor). 
 
 Note that we did not cover all possible configuration variables. For additional "advanced" configuration variables that may be useful for some users, please see [Advanced build variables](TODO).
