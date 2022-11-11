@@ -34,4 +34,4 @@ Once you're convinced Lunar Monitor is working correctly, you are actually done 
 
 Next up is a chapter on how to effectively use git with Lunar Helper and Lunar Monitor. Note that there are people who prefer to use Lunar Helper and Lunar Monitor without git. I personally strongly recommend using git because it comes with some absolutely amazing benefits, but if you are comfortable without git, feel free to stick with the setup as is.
 
-This is more or less the end of basic Lunar Helper and Lunar Monitor information. For additional chapters, check the "Advanced" pages in the sidebar.
+This is more or less the end of basic Lunar Helper and Lunar Monitor information. For additional chapters on advanced Lunar Helper concepts, check the "Advanced" pages in the sidebar, otherwise, if you want to get started with git, check [Using git](Using-git).
