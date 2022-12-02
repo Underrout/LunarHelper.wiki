@@ -117,7 +117,7 @@ addmusick_path = Tools/AddMusicK/AddMusicK.exe
 uberasm_path = Tools/UberASMTool/UberASMTool.exe
 ```
 
-(For more information on config variables like `pixi_options` see [Passing command-line options to tools](TODO).)
+(For more information on config variables like `pixi_options` see [Passing command-line options to tools](Passing-command-line-options-to-tools).)
 
 with folder structure:
 
