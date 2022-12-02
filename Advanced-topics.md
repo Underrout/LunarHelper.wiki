@@ -4,6 +4,8 @@ Lunar Helper contains advanced features that may be useful for users with more e
 
 - [Using git](Using-git) - Chapter with a short explanation of git, links to git tutorials as well as information specifically about using git for hacking projects
 
+- [Passing command-line options to tools](Passing-command-line-options-to-tools) - Chapter on passing additional command line options to PIXI, GPS and other tools
+
 - [Customizing the emulator](Customizing-the-emulator) - Chapter on specifying an emulator explicitly instead of Lunar Helper attempting to use the emulator you have configured for Lunar Magic
 
 - [Creating your own initial patch](Creating-your-own-initial-patch) - Chapter on creating a custom initial patch, which is applied on top of the clean vanilla ROM at the start of the Build process
