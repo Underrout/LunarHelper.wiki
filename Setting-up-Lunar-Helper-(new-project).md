@@ -302,4 +302,4 @@ Make sure to save your config files are editing them!
 
 Your Lunar Helper should now be fully set up, if you're following along with this setup, feel free to now move on to [Setting up Lunar Monitor](Setting-up-Lunar-Monitor). 
 
-Note that we did not cover all possible configuration variables. For additional "advanced" configuration variables that may be useful for some users, please see [Advanced configuration](Advanced-configuration).
+Note that we did not cover all possible configuration variables. For additional "advanced" configuration that may be useful for some people, please see [Advanced topics](Advanced-topics).
