@@ -6,11 +6,12 @@ After setting up the files in the `Lunar Helper` folder of the `LunarHelper-vX.X
 
 It should contain the following:
 
-- a `DLLs` folder
+- a `lunar_monitor` folder
 - a `lunar-monitor-config.txt` file
 - a `LunarMonitorLoader.exe` file
+- a `usertoolbar.txt`file
 
-Take the `DLLs` folder and the `LunarMonitorLoader.exe` file and copy both of them to the same folder as your project's Lunar Magic executable. In the example used throughout the Lunar Helper setup, it would look like this afterwards:
+Take the `lunar_monitor` folder, `usertoolbar.txt` file and the `LunarMonitorLoader.exe` file and copy all of them to the same folder as your project's Lunar Magic executable. In the example used throughout the Lunar Helper setup, it would look like this afterwards:
 
 ```
 MyHack/
@@ -18,9 +19,10 @@ MyHack/
 ├── Other/
 ├── Tools/
 │   └── LunarMagic/
-│       ├── DLLs
+│       ├── lunar_monitor
 │       ├── Lunar Magic.exe
-│       └── LunarMonitorLoader.exe
+|       ├── LunarMonitorLoader.exe
+│       └── usertoolbar.txt
 ├── Levels/
 └── Build/
 ```
