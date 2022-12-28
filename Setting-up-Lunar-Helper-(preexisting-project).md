@@ -292,6 +292,8 @@ MyHack/
 
 then we could write `temp = Build/Temp/Temp.smc` and have the temporary ROM be built inside its own designated folder.
 
+(Note for PIXI users: PIXI resolves the list path relative to the ROM it's patching, so you have to keep that in mind when specifying the `-l` option for PIXI. I.e. with the above setup, you will have to use `pixi_options = -l ../../Tools/PIXI/list.txt`, because PIXI will start the search for the list file from the temporary ROM's directory.)
+
 `package` specifies the path and name of an output .bps patch that Lunar Helper can create for you from your output ROM. Following from the example above, maybe we would like this to also be output in our `Build` folder, then we could use `package = Build/MyFunHack.bps`.
 
 # Finishing up
