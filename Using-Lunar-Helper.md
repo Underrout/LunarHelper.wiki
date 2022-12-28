@@ -2,7 +2,7 @@ Now that you've successfully built your ROM, let's talk a bit about using Lunar 
 
 While you have Lunar Helper open, press `H` to see a list of the available functions, with a short explanation of each of them:
 
-![LunarHelper_zpfAoNFIHo](https://user-images.githubusercontent.com/8695490/201216351-aa0ff0a3-415b-460f-8aec-8900bae1e20a.png)
+![LunarHelper_B3W45zWBzi](https://user-images.githubusercontent.com/8695490/209853858-7c0689da-fd5c-441c-838d-9b9c736df676.png)
 
 I'll go into a little more detail on each of them, with some relatively important notes along the way!
 
@@ -39,6 +39,10 @@ If you prefer opening Lunar Magic yourself, please ensure you do so by opening `
 ## `P - Package`
 
 This will first do a full rebuild of your hack and then create a BPS patch of the `output` ROM at the `package` path. Very useful for publishing your hack with ease.
+
+## `O - Open project in File Explorer`
+
+This will just pop up your configured `dir` folder, which is usually the root of your project folder, in the file explorer. Useful if you quickly need to access a file or move stuff around.
 
 # Moving on
 
