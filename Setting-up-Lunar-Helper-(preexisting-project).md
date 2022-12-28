@@ -21,6 +21,8 @@ Let's take a look through the config files, these are the files starting with `c
 
 These files tell Lunar Helper about the structure of your project and let you customize Lunar Helper's behavior.
 
+Note that Lunar Helper will parse all files starting with `config_` that end in `.txt`, so once you're comfortable, you can feel free to split the configuration up into different files or combine it however you like it!
+
 ## dir
 
 Let's start with `config_project.txt`. Go ahead and open the file in a text editor of your choice. At the very top, you will see:
