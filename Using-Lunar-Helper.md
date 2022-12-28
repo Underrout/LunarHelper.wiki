@@ -34,7 +34,7 @@ This function also has a secondary use, allowing you to insert a specific "test 
 
 This function will actually launch Lunar Magic and immediately open your `output` ROM. This is the preferred way of opening your ROM in Lunar Magic, since Lunar Helper will ensure that Lunar Monitor is running inside Lunar Magic when this function is used. 
 
-If you prefer opening Lunar Magic yourself, please ensure you do so by opening `LunarMonitorLoader.exe` instead of launching your Lunar Magic directly, since Lunar Monitor will **not** be running otherwise!
+If you prefer opening Lunar Magic yourself, please ensure you are either opening it via double clicking on `LunarMonitorLoader.exe` or by using a Lunar Magic executable in the same folder as it, otherwise Lunar Monitor may not be injected, which could cause issues down the road.
 
 ## `P - Package`
 
