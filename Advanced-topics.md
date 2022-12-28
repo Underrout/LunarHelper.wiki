@@ -16,8 +16,8 @@ Lunar Helper contains advanced features that may be useful for users with more e
 
 - [Inserting globules](Inserting-globules) - Chapter on inserting and using "globules", which are subroutines/data that can be inserted globally by Lunar Helper and then shared between all tools and patches
 
-- [Lunar Helper command line usage](Lunar Helper command line usage) - Chapter on using Lunar Helper on the command line/inside scripts
+- [Lunar Helper command line usage](Lunar-Helper-command-line-usage) - Chapter on using Lunar Helper on the command line/inside scripts
 
-- [Getting Lunar Helper information in asm](Getting Lunar Helper information in asm) - Chapter on retrieving information about Lunar Helper inside asm resources during builds
+- [Getting Lunar Helper information in asm](Getting-Lunar-Helper-information-in-asm) - Chapter on retrieving information about Lunar Helper inside asm resources during builds
 
 - [Custom quick build triggers](Custom-quick-build-triggers) - Chapter on specifying custom quick build triggers, which can be used to re-insert resources when other resources are re-inserted
