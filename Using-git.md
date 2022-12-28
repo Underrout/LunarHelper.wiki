@@ -2,6 +2,8 @@
 
 Git is a very popular version control tool. It is used to keep track of changes in files in an organized way, which can be incredibly helpful in the context of a hacking project.
 
+If you're curious what using git for hacking might look like in practice, I made a [video](https://youtu.be/wKhRWyUdJ94) of me setting up and using my [project template](https://github.com/Underrout/smw-project-template) for summer C3 2022 which you can check out if you want to see things in action.
+
 Benefits of using git instead of Lunar Magic's restore system or manual backups include:
 - being able to restore the entire project instead of just the ROM
 - being able to push the project and its entire history to git repository hosting services for remote "backups"
