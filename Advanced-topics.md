@@ -12,8 +12,6 @@ Lunar Helper contains advanced features that may be useful for users with more e
 
 - [Human readable map16 format](Human-readable-map16-format) - Chapter on using a human readable map16 file format instead of Lunar Magic's binary format
 
-- [Inserting a test level](Inserting-a-test-level) - Chapter on inserting a test level when using Lunar Helper's `Test` function
-
 - [Multiple build profiles](Multiple-build-profiles) - Chapter on using several different configurations for building your hack that you can freely switch between as needed
 
 - [Inserting globules](Inserting-globules) - Chapter on inserting and using "globules", which are subroutines/data that can be inserted globally by Lunar Helper and then shared between all tools and patches
