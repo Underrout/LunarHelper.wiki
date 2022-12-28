@@ -12,7 +12,7 @@ to one of my config files. Since retroarch also needs to know which core to use,
 ```
 emulator_options = -L C:/Program Files/retroarch/cores/snes9x_libretro.dll
 ```
-to let it know to load a snes9x core. Other emulators may or may not required command line options.
+to let it know to load a snes9x core. Other emulators may or may not required command line options, please check the corresponding emulator's readme to find out which command line options are available for yours.
 
 ## Automatic emulator reload after builds
 
