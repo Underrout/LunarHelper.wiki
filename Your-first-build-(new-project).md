@@ -21,7 +21,7 @@ MyHack/
 
 Open `LunarHelper/LunarHelper.exe`, you should be greeted by a screen like this:
 
-![LunarHelper_MkNe3a7stu](https://user-images.githubusercontent.com/8695490/200652878-0038ba4b-4a37-4d9c-bfd9-c19d7113f26e.png)
+![LunarHelper_auVFuGQF6H](https://user-images.githubusercontent.com/8695490/209853506-e5836738-571c-41b0-81a5-f942ad630735.png)
 
 Pressing `H` will explain each of the available functions, but for now we will focus only on the `B - (Re)Build` function. All (remaining) functions will later be explained in [Using Lunar Helper](Using-Lunar-Helper).
 
