@@ -64,7 +64,7 @@ Go ahead and make a folder called `Other` in your project's main folder, for me 
 
 You can now remove the `initial_patches` folder from your `LunarHelper` folder, if you want. You can always switch your `initial_patch.bps` patch out for a different one later too.
 
-*See also:* [Creating your own initial patch](TODO)
+*See also:* [Creating your own initial patch](Creating-your-own-initial-patch)
 
 ## Patches
 
