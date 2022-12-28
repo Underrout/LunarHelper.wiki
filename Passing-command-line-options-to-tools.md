@@ -14,3 +14,5 @@ For example, if I wanted GPS output to include more information during insertion
 The `lm_level_import_flags` variable is a bit different than the others, since it only controls whether the amount of screens in levels is auto-set during insertion or not. Setting it to 1 will auto-set the screen amount, 0 won't, the default is 1.
 
 Any of the other options are passed to the underlying tools verbatim.
+
+For information on the available options, please consult the corresponding tool's readme file(s).
