@@ -25,8 +25,6 @@ As you can see, the profiles are color-coded to make it easy to tell which profi
 
 When you use Lunar Helper now, the config files in the corresponding profile's folder will apply. Note that every time you close and reopen Lunar Helper, you will be placed back in the default profile.
 
-***
-
 ## Advanced profiles for coders
 
 For the asm-savy, Lunar Helper will generate a `.lunar_helper/current_profile.asm` file in the configured working directory before every type of build, which you can read from to customize asm at a granular level if desired.
