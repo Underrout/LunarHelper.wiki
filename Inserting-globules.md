@@ -24,7 +24,7 @@ Note that globule code must end in `RTL`.
 
 If we place this file in our `Globules` folder, Lunar Helper will insert the code into our ROM at the start of our next (quick) build.
 
-After Lunar Helper inserts globules at the start of a build, it will store a file containing the address of the inserted globule's labels to `.lunar_helper/globules/globule_name.asm`. In our case, this would be `.lunar_helper/globules/MakeBig.asm`. The labels in this file are prefixed with the name of the globule, meaning our code would have the label `MakeBig_main`. Every label is also available as a define, meaning `!MakeBig_main` will contain the address of the code as well.
+After Lunar Helper inserts globules at the start of a build, it will store a file containing the address of the inserted globule's labels to `.lunar_helper/globules/globule_name.asm`. (Note that for technical reasons the `.lunar_helper` folder will be in the same folder as your `output` ROM, rather than the `dir` folder.) In our case, this would be `.lunar_helper/globules/MakeBig.asm`. The labels in this file are prefixed with the name of the globule, meaning our code would have the label `MakeBig_main`. Every label is also available as a define, meaning `!MakeBig_main` will contain the address of the code as well.
 
 To call our `main` function, we would just `incsrc` the `.lunar_helper/globules/MakeBig.asm` file and then call it using the `%call_globule` macro. This macro is automatically included when including any globule and allows you to easily call a globule function. In our case it might look something like this:
 ```
