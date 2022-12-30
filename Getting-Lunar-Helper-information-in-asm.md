@@ -1,7 +1,8 @@
 In some cases, it may be useful to get information about Lunar Helper from within asm files.
 
 Information about Lunar Helper is available in the `.lunar_helper/defines.asm` file, which 
-can be freely included using `incsrc` from any other resource and is generated before each (Quick) Build.
+can be freely included using `incsrc` from any other resource and is generated in the same 
+folder as the `output` ROM before each (Quick) Build.
 
 For details on the available defines, feel free to take a look at the contents of the file.
 
