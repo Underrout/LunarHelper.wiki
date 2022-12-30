@@ -25,6 +25,12 @@ exception of `Patches`). (_See_ [Build order](Setting-up-Lunar-Helper-(new-proje
 For example, we could have a `PIXI -> GPS` trigger, which would make it so whenever PIXI is 
 re-inserted by Quick Build, it will also re-insert GPS afterwards.
 
+A special symbol that you can use on the right side of a trigger is `Rebuild`. This 
+basically just means "if the resource on the left side changes, rebuild the whole ROM". 
+I.e. `Patches/hexedits.asm -> Rebuild` will ensure the ROM is rebuilt from scratch 
+if a change is detected in your `hexedits.asm` patch, which can be useful, since hexedits
+can't be applied and removed as cleanly as other types of code usually.
+
 Note that triggers can trigger other triggers, i.e. if we have `PIXI -> GPS` and 
 `GPS -> Map16` triggers and PIXI is re-inserted by Quick Build, then GPS will be 
 re-inserted at some point after PIXI and Map16 will be re-inserted at some point
