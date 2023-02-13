@@ -26,7 +26,7 @@ If we place this file in our `Globules` folder, Lunar Helper will insert the cod
 
 After Lunar Helper inserts globules at the start of a build, it will store a file containing the address of the inserted globule's labels to `.lunar_helper/globules/globule_name.asm`. (Note that for technical reasons the `.lunar_helper` folder will be in the same folder as your `output` ROM, rather than the `dir` folder.) In our case, this would be `.lunar_helper/globules/MakeBig.asm`. The labels in this file are prefixed with the name of the globule, meaning our code would have the label `MakeBig_main`. Every label is also available as a define, meaning `!MakeBig_main` will contain the address of the code as well.
 
-To call our `main` function, we would just `incsrc` the `.lunar_helper/globules/MakeBig.asm` file and then call it using the `%call_globule` macro. This macro is automatically included when including any globule and allows you to easily call a globule function. In our case it might look something like this:
+To call our `main` function, we would just `incsrc` the `.lunar_helper/globules/MakeBig.asm` file and then call it using the `%call_globule` (or the shorter, but equivalent, `%call`) macro. This macro is automatically included when including any globule and allows you to easily call a globule function. In our case it might look something like this:
 ```
 incsrc "../../.lunar_helper/globules/MakeBig.asm"`
 
@@ -34,13 +34,13 @@ main:
     LDA $14
     AND #$07  ; every 8th frame...
     BNE .skip
-    %call_globule(MakeBig_main)  ; make player big
+    %call_globule(MakeBig_main)  ; make player big, %call(MakeBig_main) also works
 .skip
     RTL
 ```
 Obviously it's overkill to use a globule for such simple code, but if you had more complex code, large chunks of data or need to operate on label addresses in some way, globules can come in very handy.
 
-You might wonder if globules can call code or access data from other globules. This can actually be accomplished by using the `;LH> import` command in a globule file. For example, to use the globule `HDMARoutines.asm` in a different globule, let's call it `MyGlobule.asm`, we would put the line `;LH> import HDMARoutines.asm` somewhere in the `MyGlobule.asm` file, usually somewhere near the top. Note that the `;` is very important, since it will prevent asar from parsing the command as if it were asar code (which it is **not**, it's just a little note for Lunar Helper). This should be all that's needed, you should be able to call routines from the `HDMARoutines.asm` file using `%call_globule` just like you would be able to from anywhere else. Notably, you do **not** have to `incsrc` the globule file from the `.lunar_helper` folder like you would have to when wanting to use the globule from within, say, UberASM Tool. Lunar Helper should automatically ensure that globules that import other globules are (re)inserted in the proper order.
+You might wonder if globules can call code or access data from other globules. This can actually be accomplished by using the `;LH> import` command in a globule file. For example, to use the globule `HDMARoutines.asm` in a different globule, let's call it `MyGlobule.asm`, we would put the line `;LH> import HDMARoutines.asm` somewhere in the `MyGlobule.asm` file, usually somewhere near the top. Note that the `;` is very important, since it will prevent asar from parsing the command as if it were asar code (which it is **not**, it's just a little note for Lunar Helper). This should be all that's needed, you should be able to call routines from the `HDMARoutines.asm` file using `%call_globule` or `%call` just like you would be able to from anywhere else. Notably, you do **not** have to `incsrc` the globule file from the `.lunar_helper` folder like you would have to when wanting to use the globule from within, say, UberASM Tool. Lunar Helper should automatically ensure that globules that import other globules are (re)inserted in the proper order.
 
 You can use multiple `;LH> import` commands in the same file if needed, but you can also import multiple globules on a single line, just separate the filenames with a comma: `;LH> import Globule1.asm, Globule2.asm`.
 
@@ -50,7 +50,7 @@ Note that the `;LH> import` command **only** works inside globules, outside of g
 
 ### Reading data
 
-Note that since globules are likely in different banks than the code accessing it, you will probably want to use long addressing or change the data bank register when reading data from a globule. (The `%call_globule` macro handles this for you when calling globule functions.)
+Note that since globules are likely in different banks than the code accessing it, you will probably want to use long addressing or change the data bank register when reading data from a globule. (The `%call_globule`/`%call` macro handles this for you when calling globule functions.)
 
 ### Globules without labels
 
