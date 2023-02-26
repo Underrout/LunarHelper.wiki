@@ -43,3 +43,5 @@ Depending on whether you're setting up an entirely new project or a preexisting 
 
 - [Lunar Helper setup (new project)](https://github.com/Underrout/LunarHelper/wiki/Setting-up-Lunar-Helper-(new-project))
 - [Lunar Helper setup (preexisting project)](https://github.com/Underrout/LunarHelper/wiki/Setting-up-Lunar-Helper-(preexisting-project))
+
+If you run into any issues, think you have spotted a bug or need assistance with anything else related to Lunar Helper or Lunar Monitor, feel free to join the [Discord support server](https://discord.gg/SbRM8mUjdE).
